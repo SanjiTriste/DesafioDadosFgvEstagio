@@ -1,0 +1,2 @@
+TF-IDF: acurácia 0.782 (dp 0.126) | F1-macro 0.757 (dp 0.143)
+Embeddings: acurácia 0.847 (dp 0.106) | F1-macro 0.818 (dp 0.124)

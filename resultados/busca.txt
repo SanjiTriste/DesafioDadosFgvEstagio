@@ -1,0 +1,19 @@
+Consulta: "déficit fiscal e endividamento do governo"
+  0.777 | id 1 | Despesa com juros da dívida pública chega a 6,2% do PIB em doze meses (Contas Públicas)
+  0.758 | id 40 | Governo central tem déficit primário de R$ 18,4 bilhões em maio (Contas Públicas)
+  0.738 | id 60 | Dívida bruta do governo geral sobe para 78,1% do PIB (sem categoria)
+
+Consulta: "queda da atividade industrial"
+  0.713 | id 63 | Indústria fecha vagas em dois meses seguidos, mostram dados do Caged (Mercado de Trabalho)
+  0.605 | id 48 | Produção industrial recua 0,9% em abril e interrompe sequência de altas (Atividade Econômica)
+  0.564 | id 41 | INCC-M sobe 0,62% e custo da construção reflete reajuste da mão de obra (sem categoria)
+
+Consulta: "valorização do dólar e impacto nas exportações"
+  0.596 | id 22 | Dólar fecha acima de R$ 5,50 com aversão a risco no exterior (sem categoria)
+  0.551 | id 6 | Real tem a maior desvalorização entre moedas emergentes em 2024 (Setor Externo e Câmbio)
+  0.545 | id 38 | Importações de bens de capital caem 5% e refletem juros elevados (Setor Externo e Câmbio)
+
+Consulta: "pressão dos salários sobre os preços"
+  0.590 | id 23 | Reajustes salariais em negociações coletivas superam a inflação pelo décimo mês seguido (Mercado de Trabalho)
+  0.557 | id 41 | INCC-M sobe 0,62% e custo da construção reflete reajuste da mão de obra (sem categoria)
+  0.548 | id 20 | Inflação de serviços segue resistente e preocupa analistas (Inflação)
